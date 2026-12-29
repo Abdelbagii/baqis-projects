@@ -7,13 +7,14 @@
   <meta name="description" content="Baqi's Projects — a growing collection of useful tools and creative experiments.">
   <title>BAQI'S PROJECTS</title>
   <link rel="stylesheet" href="style.css">
+  <script type="module" src="catalog.js"></script>
 </head>
 <body>
   <div class="site-shell">
     <header class="site-header">
       <a href="#top" class="logo" aria-label="Baqi's Projects home"><span class="logo-mark">B<span>.</span></span><span>BAQI'S<br>PROJECTS</span></a>
       <nav aria-label="Main navigation">
-        <a href="#projects">Projects</a>
+        <a href="#all-projects">Projects</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -49,12 +50,28 @@
         </div>
       </section>
 
+      <section id="all-projects" class="catalog-section" aria-labelledby="catalog-title">
+        <div class="catalog-heading">
+          <div><p class="eyebrow">02 / COMPLETE COLLECTION</p><h2 id="catalog-title">All public projects<span class="accent-dot">.</span></h2></div>
+          <p>Browse the full collection of my public GitHub repositories.</p>
+        </div>
+        <div class="catalog-controls">
+          <label class="catalog-search"><span class="sr-only">Search projects</span><input id="project-search" type="search" placeholder="Search projects, descriptions, or languages…"></label>
+          <label><span class="sr-only">Filter by language</span><select id="language-filter"><option value="All">All languages</option></select></label>
+          <label><span class="sr-only">Sort projects</span><select id="project-sort"><option value="newest">Recently updated</option><option value="name">Name A–Z</option><option value="oldest">Oldest updated</option></select></label>
+        </div>
+        <div class="catalog-count"><span id="project-count">Loading projects…</span><span>Public GitHub repositories</span></div>
+        <div id="repo-grid" class="repo-grid"></div>
+        <p id="catalog-empty" class="catalog-empty" hidden>No projects match that search. Try another keyword or language.</p>
+        <button id="load-more" type="button" class="load-more" hidden>Show more projects <span aria-hidden="true">↓</span></button>
+      </section>
+
       <section id="about" class="about-section" aria-labelledby="about-title">
-        <div class="about-heading"><p class="eyebrow">02 / ABOUT</p><h2 id="about-title">Making things<br>one project at a time<span class="accent-dot">.</span></h2></div>
+        <div class="about-heading"><p class="eyebrow">03 / ABOUT</p><h2 id="about-title">Making things<br>one project at a time<span class="accent-dot">.</span></h2></div>
         <div class="about-copy"><p>I learn by building. Each project here is a chance to try a new idea, solve a real problem, and get a little better at making software.</p><p>Right now I'm exploring Python, web apps, and creative tools. The next idea could be anything.</p><div class="skills"><span>Python</span><span>Flask</span><span>JavaScript</span><span>HTML & CSS</span><span>SQLite</span></div></div>
       </section>
 
-      <section id="contact" class="contact-section" aria-labelledby="contact-title"><div><p class="eyebrow">03 / SAY HELLO</p><h2 id="contact-title">Let's see what<br><em>comes next.</em></h2></div><a href="https://github.com/Abdelbagii" target="_blank" rel="noopener noreferrer">Visit my GitHub <span aria-hidden="true">↗</span></a></section>
+      <section id="contact" class="contact-section" aria-labelledby="contact-title"><div><p class="eyebrow">04 / SAY HELLO</p><h2 id="contact-title">Let's see what<br><em>comes next.</em></h2></div><a href="https://github.com/Abdelbagii" target="_blank" rel="noopener noreferrer">Visit my GitHub <span aria-hidden="true">↗</span></a></section>
     </main>
     <footer><span>BAQI'S PROJECTS © 2026</span><span>Built with curiosity and a little code.</span><a href="#top">Back to top ↑</a></footer>
   </div>

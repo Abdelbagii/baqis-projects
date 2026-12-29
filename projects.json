@@ -1,0 +1,298 @@
+[
+  {
+    "name": "baqis-projects",
+    "description": "Baqi's personal project website, featuring TaskTrail, PocketLedger, and Shelfspace.",
+    "language": "CSS",
+    "url": "https://github.com/Abdelbagii/baqis-projects",
+    "homepage": null,
+    "updated_at": "2026-12-29T17:55:07Z"
+  },
+  {
+    "name": "Shelfspace",
+    "description": "A personal collection for movies, games, and music albums, with ratings, notes, and a Windows launcher.",
+    "language": "JavaScript",
+    "url": "https://github.com/Abdelbagii/Shelfspace",
+    "homepage": null,
+    "updated_at": "2026-12-29T11:43:13Z"
+  },
+  {
+    "name": "PocketLedger",
+    "description": null,
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/PocketLedger",
+    "homepage": null,
+    "updated_at": "2026-12-29T11:08:39Z"
+  },
+  {
+    "name": "tasktrail",
+    "description": null,
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/tasktrail",
+    "homepage": null,
+    "updated_at": "2026-12-29T10:49:23Z"
+  },
+  {
+    "name": "supplier-quotation-comparison-system",
+    "description": null,
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/supplier-quotation-comparison-system",
+    "homepage": null,
+    "updated_at": "2026-12-29T10:21:40Z"
+  },
+  {
+    "name": "HumanWrite-Lab",
+    "description": "Local-first academic rewriting and NLP evaluation tool powered by Ollama, Python, and Streamlit.",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/HumanWrite-Lab",
+    "homepage": null,
+    "updated_at": "2026-12-29T10:16:37Z"
+  },
+  {
+    "name": "predictive-maintenance-system",
+    "description": null,
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/predictive-maintenance-system",
+    "homepage": null,
+    "updated_at": "2026-12-24T06:23:06Z"
+  },
+  {
+    "name": "customer-support-ticket-automation",
+    "description": null,
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/customer-support-ticket-automation",
+    "homepage": null,
+    "updated_at": "2026-12-24T03:43:15Z"
+  },
+  {
+    "name": "DataGuard-AI",
+    "description": null,
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/DataGuard-AI",
+    "homepage": null,
+    "updated_at": "2026-12-19T07:06:56Z"
+  },
+  {
+    "name": "portfolio",
+    "description": null,
+    "language": "HTML",
+    "url": "https://github.com/Abdelbagii/portfolio",
+    "homepage": "https://abdelbagii.github.io/portfolio/",
+    "updated_at": "2026-12-19T06:42:53Z"
+  },
+  {
+    "name": "PageWatch",
+    "description": "Local visual website monitoring with screenshot comparisons, highlighted changes, and capture history. Built with Flask, Playwright, and Pillow.",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/PageWatch",
+    "homepage": null,
+    "updated_at": "2026-12-19T06:38:26Z"
+  },
+  {
+    "name": "est",
+    "description": null,
+    "language": null,
+    "url": "https://github.com/Abdelbagii/est",
+    "homepage": null,
+    "updated_at": "2026-11-24T07:18:31Z"
+  },
+  {
+    "name": "blank-app",
+    "description": null,
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/blank-app",
+    "homepage": null,
+    "updated_at": "2026-11-24T07:12:59Z"
+  },
+  {
+    "name": "LinkPulse",
+    "description": "A clean, modern URL shortener with real-time click tracking and per-link analytics — built with Python Flask and SQLite. Create short links, track every click, and view daily click charts from a beautiful dark dashboard.",
+    "language": "HTML",
+    "url": "https://github.com/Abdelbagii/LinkPulse",
+    "homepage": null,
+    "updated_at": "2026-06-15T10:50:33Z"
+  },
+  {
+    "name": "filepilot",
+    "description": "A Flask and SQLite productivity web app for uploading, organizing, bulk renaming, categorizing, and exporting files as ZIP folders.",
+    "language": "HTML",
+    "url": "https://github.com/Abdelbagii/filepilot",
+    "homepage": null,
+    "updated_at": "2026-06-15T04:22:57Z"
+  },
+  {
+    "name": "tripboard",
+    "description": "A clean, modern web app for planning trips end-to-end — day-by-day schedules, accommodation, transport, and a packing checklist — built with Python Flask and SQLite.",
+    "language": "HTML",
+    "url": "https://github.com/Abdelbagii/tripboard",
+    "homepage": null,
+    "updated_at": "2026-06-14T14:33:55Z"
+  },
+  {
+    "name": "-WarrantyVault",
+    "description": "A clean, modern web app for storing product warranty details, tracking expiry dates, uploading receipts, and logging repair/service history — built with Python Flask and SQLite.",
+    "language": "HTML",
+    "url": "https://github.com/Abdelbagii/-WarrantyVault",
+    "homepage": null,
+    "updated_at": "2026-06-14T06:29:03Z"
+  },
+  {
+    "name": "eventpass",
+    "description": "A lightweight, modern web application that helps universities and student clubs manage events and track attendance using QR codes — built with Python Flask, SQLite, and vanilla HTML/CSS/JS",
+    "language": "HTML",
+    "url": "https://github.com/Abdelbagii/eventpass",
+    "homepage": null,
+    "updated_at": "2026-06-13T13:25:58Z"
+  },
+  {
+    "name": "Smart-Energy-Consumption-Analyzer-Bill-Predictor",
+    "description": "An end-to-end Python web application that helps households analyze electricity usage, predict monthly bills using machine learning, detect unusual consumption patterns, and receive personalized energy-saving recommendations — all in a clean, interactive Streamlit dashboard.",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/Smart-Energy-Consumption-Analyzer-Bill-Predictor",
+    "homepage": null,
+    "updated_at": "2026-05-28T22:44:32Z"
+  },
+  {
+    "name": "Smart-Retail-Inventory-Demand-Forecasting-System",
+    "description": "An end-to-end Python web application for small businesses to manage inventory, analyse historical sales, predict future product demand using machine learning, and get intelligent restock recommendations — all in a clean, interactive dashboard.",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/Smart-Retail-Inventory-Demand-Forecasting-System",
+    "homepage": null,
+    "updated_at": "2026-05-27T12:30:13Z"
+  },
+  {
+    "name": "Context-Aware-Document-AI-RAG-System-",
+    "description": "An end-to-end Retrieval-Augmented Generation (RAG) web application that allows users to upload PDF documents and chat with their content using natural language.",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/Context-Aware-Document-AI-RAG-System-",
+    "homepage": null,
+    "updated_at": "2026-05-26T19:42:12Z"
+  },
+  {
+    "name": "spendwise",
+    "description": "A clean, dashboard-style expense tracker built with Python Flask and vanilla JavaScript. Track your daily spending, visualize categories, and manage your finances all stored locally in a JSON file. No database, no login required.",
+    "language": "JavaScript",
+    "url": "https://github.com/Abdelbagii/spendwise",
+    "homepage": null,
+    "updated_at": "2026-05-25T18:53:14Z"
+  },
+  {
+    "name": "SmartSpend-AI",
+    "description": "SmartSpend AI is an end-to-end personal finance management system built with Python, Streamlit, SQLite, and Scikit-learn. The system allows users to track income and expenses, manage transactions, set monthly budgets, view financial insights, and use AI to automatically predict transaction categories.",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/SmartSpend-AI",
+    "homepage": null,
+    "updated_at": "2026-05-14T16:18:09Z"
+  },
+  {
+    "name": "Customer-Support-Ticket-Classifier",
+    "description": "An AI-powered customer support system that classifies customer tickets, detects ticket priority, generates suggested responses, and stores ticket history using a local database.",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/Customer-Support-Ticket-Classifier",
+    "homepage": null,
+    "updated_at": "2026-05-08T03:08:00Z"
+  },
+  {
+    "name": "Smart-Task-Scheduler",
+    "description": "SmartTask Scheduler is an end-to-end task scheduling and optimization system built with Python, Streamlit, and SQLite. The system allows users to create tasks, store them in a database, run multiple scheduling algorithms, compare algorithm performance, visualize schedules using Gantt charts, and export results as CSV files.",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/Smart-Task-Scheduler",
+    "homepage": null,
+    "updated_at": "2026-05-07T18:24:18Z"
+  },
+  {
+    "name": "-Food-Calorie-Estimator",
+    "description": "A Streamlit web application that estimates total calories based on selected food items and serving amounts.",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/-Food-Calorie-Estimator",
+    "homepage": null,
+    "updated_at": "2026-05-03T17:09:03Z"
+  },
+  {
+    "name": "Rental-Price-Analyzer",
+    "description": "A machine learning web application that predicts estimated monthly rental prices in the USA using property and location features.",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/Rental-Price-Analyzer",
+    "homepage": null,
+    "updated_at": "2026-05-03T05:38:53Z"
+  },
+  {
+    "name": "Movie-Recommendation-System",
+    "description": "A machine learning web application that recommends similar movies based on movie content such as overview, genres, keywords, cast, and director.",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/Movie-Recommendation-System",
+    "homepage": null,
+    "updated_at": "2026-05-02T01:25:23Z"
+  },
+  {
+    "name": "diabetes-prediction-model",
+    "description": "A machine learning web application that predicts diabetes risk using clinical health indicators and behavioral lifestyle habits.",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/diabetes-prediction-model",
+    "homepage": null,
+    "updated_at": "2026-05-01T14:41:35Z"
+  },
+  {
+    "name": "Fake-News-Detection-App",
+    "description": "A machine learning web app that detects whether news text is likely to be real or fake using NLP and Logistic Regression.",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/Fake-News-Detection-App",
+    "homepage": null,
+    "updated_at": "2026-05-01T11:04:39Z"
+  },
+  {
+    "name": "Task-Scheduler",
+    "description": null,
+    "language": "C++",
+    "url": "https://github.com/Abdelbagii/Task-Scheduler",
+    "homepage": null,
+    "updated_at": "2026-04-28T04:28:37Z"
+  },
+  {
+    "name": "-Student-Performance-Prediction-Dashboard",
+    "description": "machine learning web application that predicts student academic performance and helps identify students who may be at risk of low performance.",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/-Student-Performance-Prediction-Dashboard",
+    "homepage": null,
+    "updated_at": "2026-04-05T10:13:00Z"
+  },
+  {
+    "name": "School-management-system",
+    "description": "C++ School management-system",
+    "language": "C++",
+    "url": "https://github.com/Abdelbagii/School-management-system",
+    "homepage": null,
+    "updated_at": "2026-04-05T08:08:02Z"
+  },
+  {
+    "name": "AI-Academic-Assistant",
+    "description": "A Streamlit-based AI system",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/AI-Academic-Assistant",
+    "homepage": null,
+    "updated_at": "2026-04-05T08:06:53Z"
+  },
+  {
+    "name": "connect-3-Using-lisp-",
+    "description": null,
+    "language": "Common Lisp",
+    "url": "https://github.com/Abdelbagii/connect-3-Using-lisp-",
+    "homepage": null,
+    "updated_at": "2026-04-04T14:37:19Z"
+  },
+  {
+    "name": "AI-Powered-Insurance-Claim-Fraud-Detection-System",
+    "description": "English NLP web app for insurance claim fraud screening using FastAPI, Streamlit, PDF text extraction, and transformer-based zero-shot classification.",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/AI-Powered-Insurance-Claim-Fraud-Detection-System",
+    "homepage": null,
+    "updated_at": "2026-04-02T05:20:37Z"
+  },
+  {
+    "name": "sportify-shop",
+    "description": "FUNDAMENTALS OF DIGITAL COMP Project",
+    "language": "JavaScript",
+    "url": "https://github.com/Abdelbagii/sportify-shop",
+    "homepage": null,
+    "updated_at": "2024-06-27T14:44:39Z"
+  }
+]
