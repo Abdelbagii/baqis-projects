@@ -56,18 +56,24 @@ h2 { font-size: clamp(36px, 4vw, 52px); letter-spacing: -.065em; line-height: 1.
 .project-card:hover { transform: translateY(-3px); box-shadow: 0 15px 34px #203b2c12; }
 .project-preview { height: 230px; position: relative; overflow: hidden; padding: 19px; }
 .preview-top { font-size: 9px; letter-spacing: .2em; font-weight: 900; position: relative; z-index: 1; }
-.pocket-preview { background: #cee7bc; color: #285344; }
-.pocket-preview strong { position: absolute; left: 25px; bottom: 30px; font-size: 44px; letter-spacing: -.07em; }
-.pocket-preview strong span { font-size: 25px; }
-.preview-shape { position: absolute; right: -10px; bottom: -15px; display: flex; align-items: end; gap: 6px; transform: rotate(-12deg); opacity: .55; }
-.preview-shape i { display: block; height: 65px; width: 29px; border-radius: 15px 15px 0 0; background: #77b08a; }
-.preview-shape i:nth-child(2) { height: 125px; }
-.preview-shape i:nth-child(3) { height: 91px; }
-.preview-shape i:nth-child(4) { height: 162px; }
-.task-preview { background: #c5d6e5; color: #273e52; }
-.preview-tasks { display: grid; gap: 9px; position: absolute; left: 22px; top: 60px; width: 73%; }
-.preview-tasks span { padding: 11px 13px; background: #eaf1f2; border-radius: 7px; font-size: 12px; font-weight: 750; box-shadow: 6px 6px 0 #91b2cb; }
-.preview-spark { position: absolute; right: 18px; bottom: -36px; font-size: 140px; color: #80a1bd; opacity: .55; }
+.pagewatch-preview { background: #cee7bc; color: #285344; }
+.preview-browser { position: absolute; top: 55px; left: 27px; width: 73%; height: 148px; background: #f8faf5; border: 2px solid #6b9c77; border-radius: 10px; box-shadow: 13px 12px 0 #90bc91; transform: rotate(-5deg); overflow: hidden; }
+.preview-browser-bar { height: 24px; background: #dcead8; display: flex; align-items: center; gap: 5px; padding-left: 11px; }
+.preview-browser-bar i { width: 6px; height: 6px; border-radius: 50%; background: #8bb498; }
+.preview-browser-page { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; padding: 17px; }
+.preview-browser-page span { height: 74px; background: #c0d7bb; border-radius: 5px; }
+.preview-browser-page span:nth-child(2) { background: repeating-linear-gradient(135deg, #e5bda9 0 8px, #f3d2bf 8px 16px); border: 3px solid #e49370; }
+.preview-browser-page span:nth-child(3) { height: 7px; grid-column: 1 / -1; background: #d3e0cf; }
+.preview-change { position: absolute; right: 15px; bottom: 26px; transform: rotate(7deg); color: #794b36; background: #ffdfc5; border: 1px solid #e2a37b; box-shadow: 4px 4px 0 #d5a482; border-radius: 5px; padding: 9px 10px; font-size: 9px; font-weight: 900; letter-spacing: .1em; }
+.document-preview { background: #c5d6e5; color: #273e52; }
+.preview-document { position: absolute; top: 47px; left: 34px; width: 52%; height: 170px; transform: rotate(-8deg); background: #f8fbfc; border-radius: 5px; box-shadow: 8px 9px 0 #8eafc7; padding: 24px 15px; display: flex; flex-direction: column; gap: 9px; }
+.preview-document span { height: 7px; background: #c6d7e1; border-radius: 6px; }
+.preview-document span:first-child { height: 14px; width: 73%; background: #80a1b9; margin-bottom: 10px; }
+.preview-document span:nth-child(4) { background: #f3bd9b; }
+.preview-document span:last-child { width: 61%; }
+.preview-answer { position: absolute; right: 17px; bottom: 29px; width: 58%; padding: 15px; border-radius: 8px; background: #eff5f4; box-shadow: 5px 6px 0 #86a8bd; font-size: 12px; font-weight: 750; }
+.preview-answer > span { color: #f08463; font-family: Georgia, serif; font-size: 22px; vertical-align: middle; }
+.preview-answer b { display: block; margin: 9px 0 0 14px; color: #678b8b; font-size: 10px; }
 .shelf-preview { background: #ecc1af; color: #733d3e; }
 .preview-covers { display: flex; position: absolute; bottom: -13px; left: 33px; gap: 5px; align-items: end; transform: rotate(-8deg); }
 .preview-covers span { display: grid; place-items: center; height: 155px; width: 84px; border-radius: 7px; background: #f39e7f; border: 2px solid #e9b39c; font-size: 60px; box-shadow: 5px 5px 0 #af8678; }

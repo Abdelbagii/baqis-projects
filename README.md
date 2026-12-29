@@ -1,6 +1,6 @@
 # BAQI'S PROJECTS
 
-A personal project website that features [PocketLedger](https://github.com/Abdelbagii/PocketLedger), [TaskTrail](https://github.com/Abdelbagii/tasktrail), and [Shelfspace](https://github.com/Abdelbagii/Shelfspace), plus a searchable catalog of all public GitHub repositories.
+A personal project website that features [PageWatch](https://github.com/Abdelbagii/PageWatch), [Document AI](https://github.com/Abdelbagii/Context-Aware-Document-AI-RAG-System-), and [Shelfspace](https://github.com/Abdelbagii/Shelfspace), plus a searchable catalog of all public GitHub repositories.
 
 **Live site:** <https://abdelbagii.github.io/baqis-projects/>
 
