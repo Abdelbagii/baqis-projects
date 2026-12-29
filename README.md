@@ -2,6 +2,8 @@
 
 A personal project website built with plain HTML and CSS. It highlights [PocketLedger](https://github.com/Abdelbagii/PocketLedger), [TaskTrail](https://github.com/Abdelbagii/tasktrail), and [Shelfspace](https://github.com/Abdelbagii/Shelfspace).
 
+**Live site:** <https://abdelbagii.github.io/baqis-projects/>
+
 ## Preview locally
 
 Open `index.html` in your browser, or serve this folder from PowerShell:
@@ -18,6 +20,6 @@ Then visit <http://127.0.0.1:8000>.
 - Change project descriptions and links as your work grows.
 - Edit colors and layout in `style.css`.
 
-## Publish with GitHub Pages
+## Update the live site
 
-Create an empty GitHub repository, push this folder, then enable Pages in the repository settings and publish from the `main` branch root. The site has no build step or dependencies.
+GitHub Pages publishes this site from the `main` branch root. After editing the files, commit and push to `main`; GitHub will rebuild the site. There is no local build step.
