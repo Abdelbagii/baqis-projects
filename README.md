@@ -1,6 +1,6 @@
 # BAQI'S PROJECTS
 
-A personal project website built with plain HTML and CSS. It highlights [PocketLedger](https://github.com/Abdelbagii/PocketLedger), [TaskTrail](https://github.com/Abdelbagii/tasktrail), and Shelfspace.
+A personal project website built with plain HTML and CSS. It highlights [PocketLedger](https://github.com/Abdelbagii/PocketLedger), [TaskTrail](https://github.com/Abdelbagii/tasktrail), and [Shelfspace](https://github.com/Abdelbagii/Shelfspace).
 
 ## Preview locally
 
@@ -17,7 +17,6 @@ Then visit <http://127.0.0.1:8000>.
 - Edit the introduction and About text in `index.html` so they sound like you.
 - Change project descriptions and links as your work grows.
 - Edit colors and layout in `style.css`.
-- When Shelfspace has a GitHub repository, replace its "Code coming to GitHub" label with a link.
 
 ## Publish with GitHub Pages
 
