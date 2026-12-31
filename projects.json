@@ -1,5 +1,13 @@
 [
   {
+    "name": "website-launch-check",
+    "description": "Local website pre-launch audit with actionable HTML reports and a manual review service page.",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/website-launch-check",
+    "homepage": null,
+    "updated_at": "2026-12-31T04:43:01Z"
+  },
+  {
     "name": "RepoAtlas",
     "description": "Local Git analytics dashboard for activity, contributors, code hotspots, and tracked files.",
     "language": "Python",

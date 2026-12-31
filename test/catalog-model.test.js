@@ -6,8 +6,9 @@ import { filterRepos, normalizeRepos } from "../catalog-model.js";
 test("snapshot contains only public Baqi repositories", () => {
   const snapshot = JSON.parse(readFileSync(new URL("../projects.json", import.meta.url), "utf8"));
   const repos = normalizeRepos(snapshot);
-  assert.equal(repos.length, 38);
+  assert.equal(repos.length, 39);
   assert.ok(repos.some((repo) => repo.name === "RepoAtlas"));
+  assert.ok(repos.some((repo) => repo.name === "website-launch-check"));
   assert.ok(repos.every((repo) => repo.url.startsWith("https://github.com/Abdelbagii/")));
   assert.ok(!repos.some((repo) => repo.name === "fyp2-public-demo"));
 });
