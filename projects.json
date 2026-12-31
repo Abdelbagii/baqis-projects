@@ -1,7 +1,15 @@
 [
   {
+    "name": "RepoAtlas",
+    "description": "Local Git analytics dashboard for activity, contributors, code hotspots, and tracked files.",
+    "language": "Python",
+    "url": "https://github.com/Abdelbagii/RepoAtlas",
+    "homepage": null,
+    "updated_at": "2026-12-31T04:17:11Z"
+  },
+  {
     "name": "baqis-projects",
-    "description": "Baqi's personal project website, featuring PageWatch, Document AI, and Shelfspace.",
+    "description": "Baqi's personal project website, featuring RepoAtlas, PageWatch, Document AI, and Shelfspace.",
     "language": "CSS",
     "url": "https://github.com/Abdelbagii/baqis-projects",
     "homepage": null,
